@@ -1,0 +1,31 @@
+table {
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid black;
+  padding: 8px;
+}
+.img1{
+    width: 100px;
+    height: 100px;
+}
+.img2{
+    text-align: center;
+    width: 250px;
+    height: 200px;
+}
+.td{
+  
+  text-align: center;
+}
+.p{
+ 
+  gap: 2px;
+}
+
+
+.mmn {
+  display: block;
+  
+}
